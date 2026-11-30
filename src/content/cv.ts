@@ -100,6 +100,35 @@ function makeCV(language: Language): CVContent {
     },
     projects: [
       {
+        id: 'drift',
+        name: 'Drift',
+        category: t('Dating · Web og iOS', 'Dating · Web and iOS'),
+        year: t('Webbeta', 'Web beta'),
+        symbol: '✦',
+        accent: 'purple',
+        url: 'https://iwannadrift.app/',
+        summary: t('Drift rundt og se, hvem du møder.', 'Drift around and see who you meet.'),
+        description: t(
+          'Drift er dating på dine vilkår. Find en date, flirt lidt eller se, hvor en god samtale fører hen. Med Privat kan du sende et anonymt like til en person, der endnu ikke kan se din profil. Hvis personen liker tilbage, matcher I, og din profil bliver synlig for dem.',
+          'Drift is dating on your terms. Find a date, flirt a little, or see where a good conversation goes. In Private mode, you can send an anonymous like to someone who can’t already see your profile. If they like you back, you match and they can see your profile.',
+        ),
+        stack: ['SwiftUI', 'Next.js', 'Supabase', 'Cloudflare'],
+        highlights: [
+          t(
+            'Opdag andre alene, som par eller med en fælles gruppeprofil.',
+            'Discover people solo, as a couple, or with a shared group profile.',
+          ),
+          t(
+            'Vælg, hvem der kan se din profil og dine albums, og hvem der må skrive før et match.',
+            'Choose who can see your profile and albums, and who can message you before a match.',
+          ),
+          t(
+            'Webbetaen er åben. iPhone-versionen klargøres til App Store i Danmark, Sverige, Norge og USA.',
+            'The web beta is live. The iPhone version is being prepared for the App Store in Denmark, Sweden, Norway, and the US.',
+          ),
+        ],
+      },
+      {
         id: 'saelg-din-bolig',
         name: 'Hjemblik · Sælg din bolig',
         category: t('Bolig & mæglersøgning', 'Property & realtor discovery'),
